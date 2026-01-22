@@ -1,0 +1,20 @@
+{
+    "model_type":"Linear Regression",
+    "problem_type":"Regression",
+    "target_variable":"price",
+    "input_features":[
+
+        {
+            "name":"area",
+            "type":"numeric",
+            "unit":"sqft",
+            "min":200,
+            "max":10000
+        }
+    ],
+
+    "output_format":"INR",
+    "version":"1.0",
+    "created_by":"ML Team"
+
+}
